@@ -10,6 +10,6 @@ https://www.visualstudio.com/downloads/
 https://www.microsoft.com/en-us/download/confirmation.aspx?id=42299
 
 ### source code link
-Albetool/weekly meal project/Food Secrets Services/foodsecretsservicessolution/Foodsecretsservices/FoodSecretService.svc.vb
+Albetool/weekly meal project/Food SecretsServices/foodsecretsservicessolution/Foodsecretsservices/FoodSecretService.svc.vb
 
 
