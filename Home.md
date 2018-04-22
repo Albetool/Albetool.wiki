@@ -1,4 +1,4 @@
-##  Welcome Healthy Meal Planner project !!
+##  Welcome to Healthy Meals Planner project !!
 
  This is an online **Healthy Meal Planner** web site to help people to control 
 their daily meals to achieve healthy life.
