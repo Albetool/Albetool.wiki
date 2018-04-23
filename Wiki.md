@@ -1,6 +1,6 @@
 ## Project Functions 
 *  ### Search recipes.
-This function allows to the user to choose to search by ingredients or max calories, it will take the search information from the user then will communicate with Spoonacular API to retrieve the search result to the user.
+This function allows to the user to search by ingredients , it will take the search information from the user then will communicate with Spoonacular API to retrieve the search result to the user.
 * ### Compare recipes.
 This function will compare between 10 Recipes then will communicate with Spoonacular API to retrieve the healthier Recipe.
 * ### Plan your daily meals.
